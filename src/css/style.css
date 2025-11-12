@@ -119,7 +119,7 @@ main {
     color: var(--cor-erro);
     font-size: var(--tamanho-fonte-erro);
     font-weight: 400;
-    margin-bottom: 4px;
+    margin-bottom: 6px;
     display: none;
 }
 
